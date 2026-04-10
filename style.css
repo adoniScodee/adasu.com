@@ -1,0 +1,10 @@
+
+body {margin:0;font-family:Arial;background:#f0f9ff;}
+.header {background:#0ea5e9;color:white;padding:20px;}
+.logo-area {display:flex;align-items:center;gap:15px;}
+.logo {width:80px;height:80px;border-radius:50%;}
+.hero {text-align:center;padding:40px;background:#38bdf8;color:white;}
+.gallery {text-align:center;padding:40px;}
+#preview {display:flex;flex-wrap:wrap;justify-content:center;}
+.contact {text-align:center;padding:40px;}
+.whatsapp {background:green;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;}
